@@ -23,6 +23,15 @@ ECE391/
 └── README.md
 ```
 
+## Skill Areas This Repository Can Represent
+
+When content is committed, this repository can highlight:
+
+- low-level software design
+- debugging and systems thinking
+- project organization for larger course codebases
+- clear documentation of setup, behavior, and outcomes
+
 ## Status
 
 Current status: placeholder repository ready for coursework content.
